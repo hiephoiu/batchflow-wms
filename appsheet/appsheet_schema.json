@@ -1,0 +1,211 @@
+{
+  "appName": "KhoVan WMS AppSheet",
+  "version": "2.0.0",
+  "dataSource": "Google Sheets (5 Tabs)",
+  "tables": [
+    {
+      "name": "Vat_Tu_SKU",
+      "displayName": "Danh Mục Hàng Hóa",
+      "key": "Ma_SKU",
+      "label": "SKU_Hien_Thi",
+      "columns": [
+        { "name": "Ma_SKU", "type": "Text", "required": true, "isKey": true },
+        { "name": "Ten_Hang", "type": "Text", "required": true },
+        { "name": "SKU_Hien_Thi", "type": "Text", "isLabel": true, "appsheetFormula": "[Ma_SKU] & \" - \" & [Ten_Hang]", "description": "Hiển thị cả Mã SKU và Tên Sản Phẩm để không bị nhầm lẫn" },
+        { "name": "Nhom_Hang", "type": "Enum", "values": ["Gạo, ngũ cốc", "Đậu, hạt khô", "Mì, bún, miến", "Đồ hộp", "Gia vị", "Sữa & Cà phê"] },
+        { "name": "Ke", "type": "Enum", "values": ["Hàng 1", "Hàng 2", "Hàng 3", "Hàng 4", "Hàng 5", "Hàng 6"] },
+        { "name": "Tang", "type": "Number" },
+        { "name": "Vi_Tri", "type": "Number" },
+        { "name": "Don_Vi", "type": "Enum", "values": ["gói", "túi", "hộp", "lon", "chai", "ly", "thanh"] },
+        { "name": "Phan_Loai_Trong_Luong", "type": "Enum", "values": ["Nhẹ", "Trung bình", "Nặng"] },
+        { "name": "Tan_Suat", "type": "Enum", "values": ["Cao", "Trung bình"] },
+        { "name": "Lead_Time_Ngay", "type": "Number" },
+        { "name": "Nhu_Cau_Ngay", "type": "Decimal" },
+        { "name": "Ton_An_Toan", "type": "Number" },
+        { "name": "Diem_Dat_Lai_Min", "type": "Number", "appsheetFormula": "[Lead_Time_Ngay] * [Nhu_Cau_Ngay] + [Ton_An_Toan]" },
+        { "name": "Ton_Kha_Dung", "type": "Number" },
+        { "name": "Can_Nhap_Them", "type": "Number", "appsheetFormula": "IF([Ton_Kha_Dung] <= [Diem_Dat_Lai_Min], [Diem_Dat_Lai_Min] * 2 - [Ton_Kha_Dung], 0)" }
+      ],
+      "defaultView": {
+        "viewType": "Deck",
+        "primaryHeader": "SKU_Hien_Thi",
+        "secondaryHeader": "Ke",
+        "summaryColumn": "Ton_Kha_Dung",
+        "sortBy": "Ke",
+        "groupBy": "Nhom_Hang"
+      }
+    },
+    {
+      "name": "Ton_Kho_Lo_FIFO",
+      "displayName": "Quản Lý Lô FIFO",
+      "key": "Lot_ID",
+      "label": "Lo",
+      "columns": [
+        { "name": "Lot_ID", "type": "Number", "required": true, "isKey": true },
+        { "name": "Ma_SKU", "type": "Ref", "referencedTable": "Vat_Tu_SKU", "required": true },
+        { "name": "Ten_Hang", "type": "Text" },
+        { "name": "Lo", "type": "Text", "isLabel": true },
+        { "name": "Thu_Tu_FIFO", "type": "Number" },
+        { "name": "Han_SuDung", "type": "Date", "required": true },
+        { "name": "Trang_Thai_HSD", "type": "Enum", "values": ["OK", "EXPIRING_SOON", "EXPIRED"] },
+        { "name": "Ton_Ban_Dau", "type": "Number" },
+        { "name": "Ton_Con_Lai", "type": "Number", "required": true },
+        { "name": "Ngay_Nhap", "type": "Date" },
+        { "name": "Nha_Cung_Cap", "type": "Text" }
+      ],
+      "defaultView": {
+        "viewType": "Table",
+        "sortBy": "Thu_Tu_FIFO",
+        "groupBy": "Ma_SKU"
+      }
+    },
+    {
+      "name": "Khach_Hang",
+      "displayName": "Danh Sách Khách Hàng",
+      "key": "ID_Khach_Hang",
+      "label": "Ten_Khach_Hang",
+      "columns": [
+        { "name": "ID_Khach_Hang", "type": "Text", "required": true, "isKey": true },
+        { "name": "Ten_Khach_Hang", "type": "Text", "required": true, "isLabel": true },
+        { "name": "Khach_Hang_Hien_Thi", "type": "Text", "appsheetFormula": "[Ten_Khach_Hang] & \" (\" & [ID_Khach_Hang] & \")\"" },
+        { "name": "So_Dien_Thoai", "type": "Phone" },
+        { "name": "Zalo_ID", "type": "Text" },
+        { "name": "Dia_Chi", "type": "Address" },
+        { "name": "Ngay_Tao", "type": "DateTime" }
+      ]
+    },
+    {
+      "name": "Don_Hang_WMS",
+      "displayName": "Điều Phối Đơn Hàng",
+      "key": "Ma_Don",
+      "label": "Ma_Don",
+      "columns": [
+        {
+          "name": "Ma_Don",
+          "type": "Text",
+          "required": true,
+          "isKey": true,
+          "editable": false,
+          "initialValue": "\"DH-\" & TEXT(TODAY(), \"YYMMDD\") & \"-\" & UPPER(RIGHT(UNIQUEID(), 4))",
+          "description": "Tự động sinh mã chuẩn WMS (ví dụ: DH-261124-A1B2), khóa không cho sửa tay để tránh nhầm lẫn"
+        },
+        { "name": "Nguon", "type": "Enum", "values": ["APPSHEET", "ZALO", "WEB"], "initialValue": "\"APPSHEET\"" },
+        {
+          "name": "Khach_Hang",
+          "type": "Ref",
+          "referencedTable": "Khach_Hang",
+          "required": true,
+          "description": "Liên kết chuẩn đến bảng Khách Hàng (hiển thị Tên Khách Hàng thay vì Mã SKU)"
+        },
+        { "name": "Trang_Thai", "type": "Enum", "values": ["NEW", "CONFIRMED", "PICKING", "STAGING", "COMPLETED", "CANCELLED"], "initialValue": "\"NEW\"" },
+        { "name": "Nguoi_Xu_Ly", "type": "Text", "initialValue": "USEREMAIL()" },
+        { "name": "Ngay_Tao", "type": "DateTime", "initialValue": "NOW()" },
+        { "name": "Bat_Dau_Picking", "type": "DateTime" },
+        { "name": "Hoan_Tat", "type": "DateTime" },
+        {
+          "name": "Deadline",
+          "type": "DateTime",
+          "required": true,
+          "initialValue": "NOW() + \"004:00:00\"",
+          "description": "Tự động cộng 4 tiếng so với giờ tạo đơn, nhân viên có thể điều chỉnh nếu cần"
+        },
+        { "name": "Thieu_Hang", "type": "Enum", "values": ["Có", "Không"], "initialValue": "\"Không\"" },
+        { "name": "Ma_Hoa_Don", "type": "Text" },
+        { "name": "Chi_Tiet_Mat_Hang", "type": "LongText", "description": "Tự động tổng hợp từ bảng con Chi_Tiet_Don_Hang hoặc nhập nhanh" }
+      ],
+      "actions": [
+        {
+          "name": "Tiếp nhận đơn",
+          "target": "Don_Hang_WMS",
+          "type": "Data: set the values of some columns in this row",
+          "setColumns": { "Trang_Thai": "\"CONFIRMED\"" },
+          "onlyIf": "[Trang_Thai] = \"NEW\""
+        },
+        {
+          "name": "Bắt đầu lấy hàng",
+          "target": "Don_Hang_WMS",
+          "type": "Data: set the values of some columns in this row",
+          "setColumns": { "Trang_Thai": "\"PICKING\"", "Bat_Dau_Picking": "NOW()" },
+          "onlyIf": "[Trang_Thai] = \"CONFIRMED\""
+        },
+        {
+          "name": "Chuyển khu tập trung",
+          "target": "Don_Hang_WMS",
+          "type": "Data: set the values of some columns in this row",
+          "setColumns": { "Trang_Thai": "\"STAGING\"" },
+          "onlyIf": "[Trang_Thai] = \"PICKING\""
+        },
+        {
+          "name": "Hoàn tất xuất kho",
+          "target": "Don_Hang_WMS",
+          "type": "Data: set the values of some columns in this row",
+          "setColumns": { "Trang_Thai": "\"COMPLETED\"", "Hoan_Tat": "NOW()" },
+          "onlyIf": "[Trang_Thai] = \"STAGING\""
+        }
+      ]
+    },
+    {
+      "name": "Chi_Tiet_Don_Hang",
+      "displayName": "Chi Tiết Mặt Hàng Đặt",
+      "key": "ID_Dong",
+      "label": "Ma_SKU",
+      "columns": [
+        { "name": "ID_Dong", "type": "Text", "required": true, "isKey": true, "initialValue": "UNIQUEID()" },
+        {
+          "name": "Ma_Don",
+          "type": "Ref",
+          "referencedTable": "Don_Hang_WMS",
+          "isPartOf": true,
+          "required": true,
+          "description": "Liên kết cha-con (Master-Detail). Khi tạo đơn hàng sẽ tự động hiện danh sách thêm mặt hàng lồng bên trong"
+        },
+        {
+          "name": "Ma_SKU",
+          "type": "Ref",
+          "referencedTable": "Vat_Tu_SKU",
+          "required": true,
+          "description": "Chọn sản phẩm. Danh sách hiển thị: HK001 - Gạo ST25 túi 5kg"
+        },
+        {
+          "name": "Ten_Hang",
+          "type": "Text",
+          "appsheetFormula": "[Ma_SKU].[Ten_Hang]",
+          "description": "Tự động lấy tên hàng theo SKU"
+        },
+        {
+          "name": "So_Luong",
+          "type": "Number",
+          "required": true,
+          "initialValue": 1,
+          "description": "Số lượng đặt (Ví dụ: 10)"
+        },
+        {
+          "name": "Don_Vi",
+          "type": "Text",
+          "appsheetFormula": "[Ma_SKU].[Don_Vi]",
+          "description": "Tự động lấy đơn vị tính theo SKU (gói, túi, hộp...)"
+        }
+      ],
+      "defaultView": {
+        "viewType": "Table",
+        "sortBy": "Ma_SKU"
+      }
+    }
+  ],
+  "automations": [
+    {
+      "name": "Bot_Dong_Bo_Don_WMS",
+      "event": "Data Change: Adds and Updates on Don_Hang_WMS",
+      "task": {
+        "type": "Call a Webhook",
+        "url": "https://batchflow-wms-demo.up.railway.app/api/webhook/appsheet",
+        "httpMethod": "POST",
+        "headers": {
+          "Content-Type": "application/json",
+          "X-Webhook-Secret": "wms-zalo-main-secret"
+        },
+        "bodyTemplate": "{\n  \"order_id\": \"<<[Ma_Don]>>\",\n  \"customer_name\": \"<<[Khach_Hang].[Ten_Khach_Hang]>>\",\n  \"source\": \"APPSHEET\",\n  \"status\": \"<<[Trang_Thai]>>\",\n  \"notes\": \"<<[Chi_Tiet_Mat_Hang]>>\",\n  \"deadline_hours\": 4\n}"
+      }
+    }
+  ]
+}

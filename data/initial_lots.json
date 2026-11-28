@@ -1,0 +1,834 @@
+[
+  {
+    "sku": "HK001",
+    "product_name": "Gạo ST25 túi 5kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 1",
+    "quantity": 63,
+    "expiry": "2027-09-21"
+  },
+  {
+    "sku": "HK002",
+    "product_name": "Gạo thơm Jasmine túi 5kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 1",
+    "quantity": 63,
+    "expiry": "2027-11-23"
+  },
+  {
+    "sku": "HK002",
+    "product_name": "Gạo thơm Jasmine túi 5kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 2",
+    "quantity": 27,
+    "expiry": "2028-02-17"
+  },
+  {
+    "sku": "HK003",
+    "product_name": "Nếp cái hoa vàng túi 2kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 1",
+    "quantity": 30,
+    "expiry": "2027-06-10"
+  },
+  {
+    "sku": "HK003",
+    "product_name": "Nếp cái hoa vàng túi 2kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 2",
+    "quantity": 46,
+    "expiry": "2027-09-08"
+  },
+  {
+    "sku": "HK003",
+    "product_name": "Nếp cái hoa vàng túi 2kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 3",
+    "quantity": 15,
+    "expiry": "2028-02-18"
+  },
+  {
+    "sku": "HK004",
+    "product_name": "Gạo lứt ST25 túi 5kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 1",
+    "quantity": 94,
+    "expiry": "2027-06-07"
+  },
+  {
+    "sku": "HK005",
+    "product_name": "Gạo lứt đỏ túi 2kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 1",
+    "quantity": 78,
+    "expiry": "2028-02-16"
+  },
+  {
+    "sku": "HK005",
+    "product_name": "Gạo lứt đỏ túi 2kg",
+    "category": "Gạo, ngũ cốc",
+    "lot": "Lô 2",
+    "quantity": 20,
+    "expiry": "2028-03-24"
+  },
+  {
+    "sku": "HK006",
+    "product_name": "Đậu đen 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 1",
+    "quantity": 42,
+    "expiry": "2027-11-24"
+  },
+  {
+    "sku": "HK006",
+    "product_name": "Đậu đen 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 2",
+    "quantity": 13,
+    "expiry": "2028-01-06"
+  },
+  {
+    "sku": "HK006",
+    "product_name": "Đậu đen 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 3",
+    "quantity": 18,
+    "expiry": "2028-01-28"
+  },
+  {
+    "sku": "HK007",
+    "product_name": "Đậu phộng rang 200g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 1",
+    "quantity": 85,
+    "expiry": "2027-10-14"
+  },
+  {
+    "sku": "HK008",
+    "product_name": "Mè trắng 200g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 1",
+    "quantity": 28,
+    "expiry": "2027-05-03"
+  },
+  {
+    "sku": "HK008",
+    "product_name": "Mè trắng 200g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 2",
+    "quantity": 57,
+    "expiry": "2027-08-07"
+  },
+  {
+    "sku": "HK009",
+    "product_name": "Đậu đỏ 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 1",
+    "quantity": 37,
+    "expiry": "2027-06-16"
+  },
+  {
+    "sku": "HK009",
+    "product_name": "Đậu đỏ 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 2",
+    "quantity": 22,
+    "expiry": "2027-12-05"
+  },
+  {
+    "sku": "HK009",
+    "product_name": "Đậu đỏ 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 3",
+    "quantity": 27,
+    "expiry": "2027-12-09"
+  },
+  {
+    "sku": "HK010",
+    "product_name": "Đậu xanh 500g",
+    "category": "Đậu, hạt khô",
+    "lot": "Lô 1",
+    "quantity": 63,
+    "expiry": "2027-07-18"
+  },
+  {
+    "sku": "HK011",
+    "product_name": "Miến dong 200g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 49,
+    "expiry": "2027-03-28"
+  },
+  {
+    "sku": "HK011",
+    "product_name": "Miến dong 200g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 15,
+    "expiry": "2027-03-29"
+  },
+  {
+    "sku": "HK012",
+    "product_name": "Bún khô 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 22,
+    "expiry": "2027-06-04"
+  },
+  {
+    "sku": "HK012",
+    "product_name": "Bún khô 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 25,
+    "expiry": "2027-06-14"
+  },
+  {
+    "sku": "HK012",
+    "product_name": "Bún khô 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 3",
+    "quantity": 16,
+    "expiry": "2027-07-02"
+  },
+  {
+    "sku": "HK013",
+    "product_name": "Phở khô 400g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 65,
+    "expiry": "2027-07-25"
+  },
+  {
+    "sku": "HK014",
+    "product_name": "Hủ tiếu khô 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 62,
+    "expiry": "2027-05-23"
+  },
+  {
+    "sku": "HK014",
+    "product_name": "Hủ tiếu khô 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 37,
+    "expiry": "2027-06-18"
+  },
+  {
+    "sku": "HK015",
+    "product_name": "Mì spaghetti 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 15,
+    "expiry": "2027-07-11"
+  },
+  {
+    "sku": "HK015",
+    "product_name": "Mì spaghetti 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 23,
+    "expiry": "2027-11-11"
+  },
+  {
+    "sku": "HK015",
+    "product_name": "Mì spaghetti 500g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 3",
+    "quantity": 49,
+    "expiry": "2027-12-05"
+  },
+  {
+    "sku": "HK016",
+    "product_name": "Mì ăn liền vị gà",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 90,
+    "expiry": "2027-03-27"
+  },
+  {
+    "sku": "HK017",
+    "product_name": "Mì ăn liền vị bò",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 64,
+    "expiry": "2027-05-26"
+  },
+  {
+    "sku": "HK017",
+    "product_name": "Mì ăn liền vị bò",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 12,
+    "expiry": "2027-06-29"
+  },
+  {
+    "sku": "HK018",
+    "product_name": "Mì ly ăn liền",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 49,
+    "expiry": "2027-07-28"
+  },
+  {
+    "sku": "HK018",
+    "product_name": "Mì ly ăn liền",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 20,
+    "expiry": "2027-08-21"
+  },
+  {
+    "sku": "HK018",
+    "product_name": "Mì ly ăn liền",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 3",
+    "quantity": 21,
+    "expiry": "2027-10-28"
+  },
+  {
+    "sku": "HK019",
+    "product_name": "Nui xoắn 400g",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 74,
+    "expiry": "2027-10-11"
+  },
+  {
+    "sku": "HK020",
+    "product_name": "Bánh đa nem khô",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 1",
+    "quantity": 27,
+    "expiry": "2027-05-23"
+  },
+  {
+    "sku": "HK020",
+    "product_name": "Bánh đa nem khô",
+    "category": "Mì, bún, miến",
+    "lot": "Lô 2",
+    "quantity": 71,
+    "expiry": "2027-11-18"
+  },
+  {
+    "sku": "HK021",
+    "product_name": "Cá mòi sốt cà hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 34,
+    "expiry": "2028-06-04"
+  },
+  {
+    "sku": "HK021",
+    "product_name": "Cá mòi sốt cà hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 22,
+    "expiry": "2029-02-24"
+  },
+  {
+    "sku": "HK021",
+    "product_name": "Cá mòi sốt cà hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 3",
+    "quantity": 13,
+    "expiry": "2029-03-31"
+  },
+  {
+    "sku": "HK022",
+    "product_name": "Cá ngừ ngâm dầu hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 65,
+    "expiry": "2027-12-12"
+  },
+  {
+    "sku": "HK023",
+    "product_name": "Thịt hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 14,
+    "expiry": "2028-06-04"
+  },
+  {
+    "sku": "HK023",
+    "product_name": "Thịt hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 36,
+    "expiry": "2028-11-28"
+  },
+  {
+    "sku": "HK024",
+    "product_name": "Bắp ngọt đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 15,
+    "expiry": "2028-06-14"
+  },
+  {
+    "sku": "HK024",
+    "product_name": "Bắp ngọt đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 10,
+    "expiry": "2028-08-28"
+  },
+  {
+    "sku": "HK024",
+    "product_name": "Bắp ngọt đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 3",
+    "quantity": 26,
+    "expiry": "2028-09-04"
+  },
+  {
+    "sku": "HK025",
+    "product_name": "Đậu Hà Lan đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 94,
+    "expiry": "2028-05-09"
+  },
+  {
+    "sku": "HK026",
+    "product_name": "Nấm rơm đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 52,
+    "expiry": "2027-12-08"
+  },
+  {
+    "sku": "HK026",
+    "product_name": "Nấm rơm đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 21,
+    "expiry": "2028-11-21"
+  },
+  {
+    "sku": "HK027",
+    "product_name": "Sữa đặc lon",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 29,
+    "expiry": "2027-10-21"
+  },
+  {
+    "sku": "HK027",
+    "product_name": "Sữa đặc lon",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 34,
+    "expiry": "2028-02-16"
+  },
+  {
+    "sku": "HK027",
+    "product_name": "Sữa đặc lon",
+    "category": "Đồ hộp",
+    "lot": "Lô 3",
+    "quantity": 24,
+    "expiry": "2028-12-26"
+  },
+  {
+    "sku": "HK028",
+    "product_name": "Nước cốt dừa lon",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 93,
+    "expiry": "2028-08-20"
+  },
+  {
+    "sku": "HK029",
+    "product_name": "Pate đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 29,
+    "expiry": "2027-11-21"
+  },
+  {
+    "sku": "HK029",
+    "product_name": "Pate đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 21,
+    "expiry": "2027-12-25"
+  },
+  {
+    "sku": "HK030",
+    "product_name": "Trái cây đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 1",
+    "quantity": 17,
+    "expiry": "2028-01-01"
+  },
+  {
+    "sku": "HK030",
+    "product_name": "Trái cây đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 2",
+    "quantity": 51,
+    "expiry": "2028-11-07"
+  },
+  {
+    "sku": "HK030",
+    "product_name": "Trái cây đóng hộp",
+    "category": "Đồ hộp",
+    "lot": "Lô 3",
+    "quantity": 15,
+    "expiry": "2029-03-09"
+  },
+  {
+    "sku": "HK031",
+    "product_name": "Đường tinh luyện 400g",
+    "category": "Gia vị",
+    "lot": "Lô 1",
+    "quantity": 88,
+    "expiry": "2028-03-29"
+  },
+  {
+    "sku": "HK032",
+    "product_name": "Muối tinh luyện 400g",
+    "category": "Gia vị",
+    "lot": "Lô 1",
+    "quantity": 47,
+    "expiry": "2027-06-05"
+  },
+  {
+    "sku": "HK032",
+    "product_name": "Muối tinh luyện 400g",
+    "category": "Gia vị",
+    "lot": "Lô 2",
+    "quantity": 30,
+    "expiry": "2027-07-28"
+  },
+  {
+    "sku": "HK033",
+    "product_name": "Hạt nêm 400g",
+    "category": "Gia vị",
+    "lot": "Lô 1",
+    "quantity": 36,
+    "expiry": "2027-10-06"
+  },
+  {
+    "sku": "HK033",
+    "product_name": "Hạt nêm 400g",
+    "category": "Gia vị",
+    "lot": "Lô 2",
+    "quantity": 40,
+    "expiry": "2028-02-22"
+  },
+  {
+    "sku": "HK033",
+    "product_name": "Hạt nêm 400g",
+    "category": "Gia vị",
+    "lot": "Lô 3",
+    "quantity": 11,
+    "expiry": "2028-04-24"
+  },
+  {
+    "sku": "HK034",
+    "product_name": "Bột ngọt 400g",
+    "category": "Gia vị",
+    "lot": "Lô 1",
+    "quantity": 94,
+    "expiry": "2028-06-22"
+  },
+  {
+    "sku": "HK035",
+    "product_name": "Tiêu đen xay 100g",
+    "category": "Gia vị",
+    "lot": "Lô 1",
+    "quantity": 54,
+    "expiry": "2027-07-09"
+  },
+  {
+    "sku": "HK035",
+    "product_name": "Tiêu đen xay 100g",
+    "category": "Gia vị",
+    "lot": "Lô 2",
+    "quantity": 16,
+    "expiry": "2027-11-29"
+  },
+  {
+    "sku": "HK036",
+    "product_name": "Nước mắm chai 500ml",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 1",
+    "quantity": 13,
+    "expiry": "2027-05-13"
+  },
+  {
+    "sku": "HK036",
+    "product_name": "Nước mắm chai 500ml",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 2",
+    "quantity": 33,
+    "expiry": "2027-09-08"
+  },
+  {
+    "sku": "HK036",
+    "product_name": "Nước mắm chai 500ml",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 3",
+    "quantity": 44,
+    "expiry": "2028-03-04"
+  },
+  {
+    "sku": "HK037",
+    "product_name": "Nước tương chai 500ml",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 1",
+    "quantity": 63,
+    "expiry": "2027-06-14"
+  },
+  {
+    "sku": "HK038",
+    "product_name": "Dầu ăn chai 1L",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 1",
+    "quantity": 71,
+    "expiry": "2027-08-18"
+  },
+  {
+    "sku": "HK038",
+    "product_name": "Dầu ăn chai 1L",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 2",
+    "quantity": 23,
+    "expiry": "2027-10-24"
+  },
+  {
+    "sku": "HK039",
+    "product_name": "Tương ớt chai",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 1",
+    "quantity": 11,
+    "expiry": "2027-08-06"
+  },
+  {
+    "sku": "HK039",
+    "product_name": "Tương ớt chai",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 2",
+    "quantity": 26,
+    "expiry": "2027-08-27"
+  },
+  {
+    "sku": "HK039",
+    "product_name": "Tương ớt chai",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 3",
+    "quantity": 21,
+    "expiry": "2028-01-01"
+  },
+  {
+    "sku": "HK040",
+    "product_name": "Tương cà",
+    "category": "Gia vị, đồ uống",
+    "lot": "Lô 1",
+    "quantity": 95,
+    "expiry": "2027-09-01"
+  },
+  {
+    "sku": "HK041",
+    "product_name": "Bánh cracker gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 17,
+    "expiry": "2027-06-17"
+  },
+  {
+    "sku": "HK041",
+    "product_name": "Bánh cracker gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 2",
+    "quantity": 69,
+    "expiry": "2027-07-30"
+  },
+  {
+    "sku": "HK042",
+    "product_name": "Bánh wafer gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 27,
+    "expiry": "2027-05-06"
+  },
+  {
+    "sku": "HK042",
+    "product_name": "Bánh wafer gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 2",
+    "quantity": 38,
+    "expiry": "2027-06-12"
+  },
+  {
+    "sku": "HK042",
+    "product_name": "Bánh wafer gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 3",
+    "quantity": 11,
+    "expiry": "2027-07-22"
+  },
+  {
+    "sku": "HK043",
+    "product_name": "Bánh gạo snack",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 78,
+    "expiry": "2027-03-03"
+  },
+  {
+    "sku": "HK044",
+    "product_name": "Khoai tây lát snack",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 43,
+    "expiry": "2027-02-20"
+  },
+  {
+    "sku": "HK044",
+    "product_name": "Khoai tây lát snack",
+    "category": "Bánh kẹo",
+    "lot": "Lô 2",
+    "quantity": 30,
+    "expiry": "2027-05-03"
+  },
+  {
+    "sku": "HK045",
+    "product_name": "Kẹo bạc hà gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 31,
+    "expiry": "2027-07-10"
+  },
+  {
+    "sku": "HK045",
+    "product_name": "Kẹo bạc hà gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 2",
+    "quantity": 10,
+    "expiry": "2027-07-14"
+  },
+  {
+    "sku": "HK045",
+    "product_name": "Kẹo bạc hà gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 3",
+    "quantity": 47,
+    "expiry": "2027-09-12"
+  },
+  {
+    "sku": "HK046",
+    "product_name": "Kẹo dẻo gói",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 90,
+    "expiry": "2027-03-16"
+  },
+  {
+    "sku": "HK047",
+    "product_name": "Socola thanh",
+    "category": "Bánh kẹo",
+    "lot": "Lô 1",
+    "quantity": 50,
+    "expiry": "2027-02-11"
+  },
+  {
+    "sku": "HK047",
+    "product_name": "Socola thanh",
+    "category": "Bánh kẹo",
+    "lot": "Lô 2",
+    "quantity": 47,
+    "expiry": "2027-02-18"
+  },
+  {
+    "sku": "HK048",
+    "product_name": "Hạt điều rang 250g",
+    "category": "Hạt, trái cây khô",
+    "lot": "Lô 1",
+    "quantity": 34,
+    "expiry": "2027-03-20"
+  },
+  {
+    "sku": "HK048",
+    "product_name": "Hạt điều rang 250g",
+    "category": "Hạt, trái cây khô",
+    "lot": "Lô 2",
+    "quantity": 12,
+    "expiry": "2027-06-27"
+  },
+  {
+    "sku": "HK048",
+    "product_name": "Hạt điều rang 250g",
+    "category": "Hạt, trái cây khô",
+    "lot": "Lô 3",
+    "quantity": 13,
+    "expiry": "2027-07-15"
+  },
+  {
+    "sku": "HK049",
+    "product_name": "Nho khô 200g",
+    "category": "Hạt, trái cây khô",
+    "lot": "Lô 1",
+    "quantity": 74,
+    "expiry": "2027-08-16"
+  },
+  {
+    "sku": "HK050",
+    "product_name": "Rong biển ăn liền",
+    "category": "Đồ ăn khô",
+    "lot": "Lô 1",
+    "quantity": 15,
+    "expiry": "2027-07-25"
+  },
+  {
+    "sku": "HK050",
+    "product_name": "Rong biển ăn liền",
+    "category": "Đồ ăn khô",
+    "lot": "Lô 2",
+    "quantity": 41,
+    "expiry": "2027-09-08"
+  },
+  {
+    "sku": "HK051",
+    "product_name": "Sữa tươi tiệt trùng 1L",
+    "category": "Sữa & Cà phê",
+    "lot": "Lô 1",
+    "quantity": 65,
+    "expiry": "2027-08-15"
+  },
+  {
+    "sku": "HK052",
+    "product_name": "Sữa bột dinh dưỡng 400g",
+    "category": "Sữa & Cà phê",
+    "lot": "Lô 1",
+    "quantity": 42,
+    "expiry": "2028-04-20"
+  },
+  {
+    "sku": "HK053",
+    "product_name": "Cà phê sữa hòa tan hộp 20 gói",
+    "category": "Sữa & Cà phê",
+    "lot": "Lô 1",
+    "quantity": 58,
+    "expiry": "2028-01-10"
+  },
+  {
+    "sku": "HK054",
+    "product_name": "Cà phê rang xay 500g",
+    "category": "Sữa & Cà phê",
+    "lot": "Lô 1",
+    "quantity": 48,
+    "expiry": "2027-11-30"
+  },
+  {
+    "sku": "HK055",
+    "product_name": "Trà xanh túi lọc hộp 25 gói",
+    "category": "Sữa & Cà phê",
+    "lot": "Lô 1",
+    "quantity": 36,
+    "expiry": "2028-06-15"
+  }
+]

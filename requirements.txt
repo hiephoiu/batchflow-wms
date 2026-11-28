@@ -1,0 +1,2 @@
+# Core security dependency (Argon2id password hashing)
+argon2-cffi>=23.1.0
