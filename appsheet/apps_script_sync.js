@@ -12,7 +12,7 @@
 
 // Cấu hình Cloud WMS Endpoint
 const WMS_CONFIG = {
-  BASE_URL: "https://batchflow-wms-demo.up.railway.app",
+  BASE_URL: "https://batchflow-wms-production.up.railway.app",
   WEBHOOK_SECRET: "wms-zalo-main-secret",
   AUTH_USERNAME: "admin",
   AUTH_PASSWORD: "admin123"

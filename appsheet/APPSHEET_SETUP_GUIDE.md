@@ -106,7 +106,7 @@ Khi nhân viên bấm tạo đơn mới (**Don Hang WMS Form**):
 Trong AppSheet -> **Automation -> Bots**:
 - **Event**: Data Change -> Adds and Updates trên bảng `Don_Hang_WMS`.
 - **Run a Task**: *Call a Webhook*.
-  - **URL**: `https://batchflow-wms-demo.up.railway.app/api/webhook/appsheet`
+  - **URL**: `https://batchflow-wms-production.up.railway.app/api/webhook/appsheet`
   - **HTTP Method**: `POST`
   - **HTTP Headers**:
     ```

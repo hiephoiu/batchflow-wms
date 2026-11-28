@@ -198,7 +198,7 @@
       "event": "Data Change: Adds and Updates on Don_Hang_WMS",
       "task": {
         "type": "Call a Webhook",
-        "url": "https://batchflow-wms-demo.up.railway.app/api/webhook/appsheet",
+        "url": "https://batchflow-wms-production.up.railway.app/api/webhook/appsheet",
         "httpMethod": "POST",
         "headers": {
           "Content-Type": "application/json",
